@@ -1,6 +1,6 @@
 cask "tinybar" do
-  version "0.16.0"
-  sha256 "c735b54b0ec21a3e022814da40766f83a4744c604aa86ec523ed4a4b1364840c"
+  version "0.17.0"
+  sha256 "6771f24a5e89e722bcc5ad3529f91d709c7bc9706d8c529c827ab1d927b56954"
 
   url "https://github.com/ThiloReintjes/tinybar/releases/download/v#{version}/Tinybar-#{version}.zip"
   name "Tinybar"
